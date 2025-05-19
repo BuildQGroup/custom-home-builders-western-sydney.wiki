@@ -61,7 +61,7 @@ Ask what smart systems they support or recommend
 * Request a demo of previously completed homes with smart features
 
 
-Builders focused on innovation and modern living, like [custom home builders western sydney](https://maps.app.goo.gl/LxJmSob3yxb1uxXEA) is known for, often lead the way in offering tech-forward homes that align with evolving buyer expectations.
+Builders focused on innovation and modern living, like [custom home builders western Sydney](https://maps.app.goo.gl/LxJmSob3yxb1uxXEA) is known for, often lead the way in offering tech-forward homes that align with evolving buyer expectations.
 Smart home integration is no longer a luxury — it’s quickly becoming an expectation, particularly among homeowners building from scratch. Fortunately, custom builders in Sydney are well-positioned to deliver homes that combine thoughtful design with intelligent technology. By incorporating smart features during the planning and construction phases, homeowners benefit from improved efficiency, greater control, and future-ready living.
 Whether you’re after a simple setup or a fully connected ecosystem, working with a builder who understands the value of smart home technology ensures your new home isn’t just beautiful — it’s brilliantly functional.
 
